@@ -177,12 +177,6 @@ PRODUCT_PACKAGES += \
     libssc \
     motorola.hardware.popup@1.0_vendor \
     vendor.qti.hardware.fingerprint@1.0 \
-    audio.primary.sm6150 \
-    libmotaudioutils \
-    libtinyalsa_moto \
-    libtinycompress_vendor \
-    libmmieffectswrapper \
-    libspeakerbundle \
     com.mot.eeprom.mot_gt24p64b_ov02a10_eeprom \
     com.mot.eeprom.mot_gt24p64b_ov16a_eeprom \
     com.mot.eeprom.mot_gt24p64b_ov2180_eeprom \
